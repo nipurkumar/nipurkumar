@@ -1,92 +1,77 @@
-<h1 align="center">Hi 👋, I'm Nipur Kumar</h1>
-<h3 align="center">Blockchain & Full Stack Developer</h3>
+<h1 align="center">Hi, I'm Nipur Kumar</h1>
+<h3 align="center">Cybersecurity · Digital Forensics · Security Engineering</h3>
+<p align="center">M.Tech Cyber Forensics | NIELIT Srinagar | GATE 2026 Qualified</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nipurkumar&label=Profile%20views&color=0e75b6&style=flat" alt="nipurkumar" />
+  <a href="https://nipurkumar.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/nipur-kumar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:nipurkumar84@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://nipurkumar.vercel.app/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-View-334155?style=for-the-badge"/></a>
 </p>
 
----
-![Snake animation](https://raw.githubusercontent.com/nipurkumar/nipurkumar/output/github-contribution-grid-snake.svg)
+## About me
 
+I'm pursuing an M.Tech in Cyber Forensics at NIELIT Srinagar, following my B.Tech in Computer Science and Engineering at PSIT Kanpur. I build security-focused software and explore SOC operations, digital evidence, incident investigation and secure application development.
 
-## 🚀 About Me
+- IT Management Intern — JS Exports International (2026)
+- Full Stack Developer Intern — SubLabs (2024)
+- GATE 2026 qualified
+- Interested in cybersecurity, digital forensics and security engineering opportunities
 
-- 🎓 B.Tech Computer Science student  
-- 🔗 Blockchain & Web3 developer  
-- 🌐 Full Stack (React, Node.js, Solidity)
-- 📍 India  
+## Featured projects
 
----
+| Project | Focus | Explore |
+|---|---|---|
+| NocTyraX | SOC alert triage, investigations and defensive response | [Exhibition](https://nipurkumar.vercel.app/projects/noctyrax) · [Source](https://github.com/nipurkumar/NocTyraX) |
+| EviNexus | Digital evidence integrity, chain of custody and forensic workflows | [Exhibition](https://nipurkumar.vercel.app/projects/evinexus) |
+| ScanChain | Encrypted messaging and malware-screening workflows | [Exhibition](https://nipurkumar.vercel.app/projects/scanchain) |
+| WorkSync | Decentralized freelancing and smart-contract escrow | [Exhibition](https://nipurkumar.vercel.app/projects/worksync) |
+| FRAS | Face recognition attendance and biometric matching | [Exhibition](https://nipurkumar.vercel.app/projects/fras) |
+| Cloud DDoS Research | Cloud traffic analysis and defensive research | [Project directory](https://nipurkumar.vercel.app/projects) |
+| Insider Threat Investigation | Digital forensic investigation and evidence analysis | [Project directory](https://nipurkumar.vercel.app/projects) |
 
-## 🌐 Socials
+My [interactive 3D portfolio](https://nipurkumar.vercel.app) presents all seven projects alongside my education, experience, skills and research. Demonstrations use synthetic evidence or simulated workflows where applicable.
 
-<p align="left">
-  <a href="https://instagram.com/me_nipurrr" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/nipur-kumar-44621825a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:nipurkumar84@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+## Technical toolkit
 
+| Area | Technologies and concepts |
+|---|---|
+| Cybersecurity & forensics | SOC triage, evidence integrity, chain of custody, OWASP fundamentals, Linux, network security |
+| Programming | Python, C++, Java, JavaScript, TypeScript, SQL, Solidity |
+| Frontend & 3D | React, Next.js, Tailwind CSS, Three.js, React Three Fiber, GSAP |
+| Backend | FastAPI, Flask, Node.js, Express |
+| Data & infrastructure | PostgreSQL, MongoDB, MySQL, Redis, Docker, Git, GitHub, Vercel |
+| Blockchain | Ethereum, Ethers.js, Web3.js, Hardhat, IPFS |
+| Computer vision | OpenCV, face recognition |
 
-### 🛠 Tech Stack
+## Learning & achievements
 
-#### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+- GATE 2026 qualified
+- HackerRank 5-star problem solving
+- 300+ data structures and algorithms problems solved
+- AWS Cloud Practitioner Essentials — course completion
+- Designing Blockchain Solutions using Amazon Managed Blockchain — course completion
+- Ethereum Developer Bootcamp with Solidity — course completion
 
-#### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-#### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-#### Blockchain / Web3
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-F7DF1E?style=for-the-badge&logo=hardhat&logoColor=black)
-![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
-
-#### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-
----
-
-## 📌 Featured Projects
-
-| Project | Description |
-|--------|-------------|
-| WorkSync | Web3 freelance platform |
-| ScanChain | Secure blockchain messaging |
-| FRAS | Face recognition attendance |
-
----
-
-## 📫 Connect with Me
-
-- 💼 LinkedIn: https://linkedin.com/in/nipur-kumar-44621825a  
-- 🐦 Twitter: https://twitter.com/nipurkumar84
-- 🌐 Portfolio: https://nipur-portfolio.vercel.app  
-
----
-
-## 📊 GitHub Stats
+## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nipurkumar&show_icons=true&theme=tokyonight" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/nipurkumar/nipurkumar/output/github-contribution-grid-snake.svg"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nipurkumar&theme=tokyonight" />
+  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nipurkumar&show_icons=true&theme=tokyonight"/>
+</p>
+
+<p align="center">
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=nipurkumar&theme=tokyonight"/>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://nipurkumar.vercel.app">Portfolio</a> ·
+  <a href="https://nipurkumar.vercel.app/resume">Résumé</a> ·
+  <a href="https://linkedin.com/in/nipur-kumar">LinkedIn</a> ·
+  <a href="mailto:nipurkumar84@gmail.com">Email</a>
 </p>
