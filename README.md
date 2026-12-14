@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://nipurkumar.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/nipur-kumar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/nipur-kumar-44621825a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:nipurkumar84@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://nipurkumar.vercel.app/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-View-334155?style=for-the-badge"/></a>
 </p>
@@ -72,6 +72,6 @@ My [interactive 3D portfolio](https://nipurkumar.vercel.app) presents all seven 
 <p align="center">
   <a href="https://nipurkumar.vercel.app">Portfolio</a> ·
   <a href="https://nipurkumar.vercel.app/resume">Résumé</a> ·
-  <a href="https://linkedin.com/in/nipur-kumar">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/nipur-kumar-44621825a">LinkedIn</a> ·
   <a href="mailto:nipurkumar84@gmail.com">Email</a>
 </p>
